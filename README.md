@@ -1,15 +1,17 @@
 # B2B Marketing & Sales Performance Dashboard (Tableau)
 
 A Tableau dashboard analysing US sales of an IT services firm: 8,399 orders from January 2009 to December 2012.
+🔗 **[View Interactive Tableau Dashboard](https://public.tableau.com:9443/views/226057089/B2BMarketingSalesPerformance?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)**
 
-## Contents
+## Dashboard Preview
 
-| Path | Description |
-|---|---|
-| `workbook/B2B_Sales_Performance.twbx` | Packaged Tableau workbook (data extract included) |
-| `data/sales_us.csv` | The underlying dataset, exported from the extract |
+![Dashboard Preview](assets/dashboard_preview.png)
 
-Open the `.twbx` in Tableau Desktop or the free Tableau Public / Tableau Reader.
+## Business Questions Answered
+
+1. Which service categories drive the highest revenue and profit margin?
+2. What are the top geographic markets and corporate sectors?
+3. How do project completion times impact overall wage margins across consultants?
 
 ## Dashboard
 
@@ -28,13 +30,8 @@ Open the `.twbx` in Tableau Desktop or the free Tableau Public / Tableau Reader.
 - **Customer risk is low:** the top 10 of 100 companies make only 17% of revenue.
 - **Discounts (average 5%) show no relationship** with deal size, margin or delivery time.
 
-## Possible improvements
+## Tools Used
 
-- Add month-over-month and year-over-year comparisons to the KPIs
-- Use the median (or exclude outliers) for days to complete; a few 19–92-day jobs skew the average
-- Use a billings-weighted margin (57.1%) instead of averaging each row's margin
-- Add consultant, sector and date filters
-
-## Tools
-
-Tableau Desktop 2026.1
+- **Tableau Public / Desktop**: Interactive dashboard design, LOD calculations, and mapping.
+- **Microsoft Excel**: Data source structure.
+- **GitHub**: Version control and project documentation.
