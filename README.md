@@ -1,7 +1,7 @@
 # B2B Marketing & Sales Performance Dashboard (Tableau)
 
 A Tableau dashboard analysing US sales of an IT services firm: 8,399 orders from January 2009 to December 2012.
-🔗 **[View Interactive Tableau Dashboard](https://public.tableau.com:9443/views/226057089/B2BMarketingSalesPerformance?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)**
+🔗 **[View Interactive Tableau Dashboard](https://public.tableau.com/app/profile/osman.mab.ruk/viz/226057089/B2BMarketingSalesPerformance)**
 
 ## Dashboard Preview
 
